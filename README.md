@@ -1,5 +1,8 @@
 # Vorschicht
 
+> **Paused.** I'm not developing or supporting this project right now. The repository is
+> archived and read-only: no new issues, pull requests or discussions. I may pick it up again later.
+
 **An autonomous software studio on a Claude subscription.** Vorschicht ("the shift before yours") is
 a 24/7 orchestrator that plans, builds, reviews, tests, merges, deploys and documents across your
 projects using **Claude Code in headless mode** — and escalates only real decisions to you, as
@@ -9,7 +12,7 @@ design without an API key and without API costs.
 > **Status: experimental — not in production use.** Phases 0–8 of the build plan are closed and
 > tested (≈3 000 tests, ~100 of them browser cases); Phase 9, the supervised pilot, has not started.
 > The studio has never worked on a real writable project, and the reference deployment is stopped.
-> Issues and pull requests are welcome; see [Status & roadmap](#status--roadmap).
+> See [Status & roadmap](#status--roadmap).
 >
 > **Gates (CLAUDE.md §22):** 65 green · 5 deferred · 9 open — counted by
 > `infra/scripts/gate-doku.mjs` on every gate run, which fails when this line disagrees with the spec.
